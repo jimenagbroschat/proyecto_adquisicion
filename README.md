@@ -43,3 +43,5 @@ El objetivo del proyecto es analizar los datos del Mundial de Fútbol 2026 media
 - Archivo Power BI del Bloque 3.
 
 
+
+
