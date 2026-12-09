@@ -4,9 +4,9 @@ import plotly.graph_objects as go
 import streamlit as st
 
 # APERTURA DE TODOS LOS ARCHIVOS
-partidos = pd.read_excel("partidosWC26.xlsx")
-eventos = pd.read_excel("eventosWC26.xlsx")
-jugadores = pd.read_excel("jugadoresWC2026.xlsx")
+partidos = pd.read_excel("data/processed/partidosWC26.xlsx")
+eventos = pd.read_excel("data/processed/eventosWC26.xlsx")
+jugadores = pd.read_excel("data/processed/jugadoresWC2026.xlsx")
 
 
 # ANÁLISIS 1: VENTANAS DE PARTIDOS 
