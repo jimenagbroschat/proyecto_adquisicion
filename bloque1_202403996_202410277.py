@@ -545,7 +545,7 @@ print(jugadores.head())
 # 10. EXPORTACIÓN DEL RESULTADO
 # =============================================================================
 
-jugadores.drop(columns=["player_id"]).to_excel("jugadoresWC2026.xlsx", index=True)
+jugadores.drop(columns=["player_id"]).to_excel("data/processed/jugadoresWC2026.xlsx", index=True)
 print("\nArchivo jugadoresWC2026.xlsx exportado correctamente.")
 
 # =============================================================================
@@ -781,7 +781,7 @@ print("\nNulos:")
 print(eventos.isna().sum())
 
 # Exportamos los eventos a Excel conservando el índice index_evento.
-eventos.to_excel("eventosWC26.xlsx", index=True)
+eventos.to_excel("data/processed/eventosWC26.xlsx", index=True)
 
 # =============================================================================
 # PREPARACIÓN PARTIDOS
@@ -1049,7 +1049,7 @@ print("\nTipos de datos:")
 print(partidos.dtypes)
 
 # Exportamos los partidos limpios manteniendo el índice.
-partidos.to_excel("partidosWC26.xlsx", index=True)
+partidos.to_excel("data/processed/partidosWC26.xlsx", index=True)
 
 
 
