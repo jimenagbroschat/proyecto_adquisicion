@@ -8,7 +8,7 @@ from sklearn.linear_model import LinearRegression
 # =============================================================================
 
 #cargamos los datos y hacemos una exploracion incial para ver como esta construido el dataframe
-stats_raw = pd.read_csv("2026player_stats.csv", sep=";")
+stats_raw = pd.read_csv("data/raw/2026player_stats.csv", sep=";")
 print("\nEstadísticas de jugadores")
 print(stats_raw.head())
 print("Dimensiones:", stats_raw.shape)
@@ -31,13 +31,13 @@ aun que no se usen en la creación del df, si se usaran para otros (el de partid
 #como seleccion_nacional
 # Información general de cada jugador: club, valor de mercado, partidos con la
 # selección, etc.
-jugadores_raw = pd.read_csv("2026squads_and_players.csv", sep=";")
+jugadores_raw = pd.read_csv("data/raw/2026squads_and_players.csv", sep=";")
 
 print("\n--- Información general de jugadores ---")
 print(jugadores_raw.head())
 print("Dimensiones:", jugadores_raw.shape)
 print("Columnas:", jugadores_raw.columns.tolist())
-selecciones_raw = pd.read_csv("2026nationalteams.csv", sep=",")
+selecciones_raw = pd.read_csv("data/raw/2026nationalteams.csv", sep=",")
 
 print("\n--- Selecciones nacionales ---")
 print(selecciones_raw.head())
@@ -557,7 +557,7 @@ print("\nArchivo jugadoresWC2026.xlsx exportado correctamente.")
 # =============================================================================
 
 #cargamos los datos y hacemos una exploracion incial para ver como esta construido el dataframe
-eventos = pd.read_csv("2026match_register.csv", sep = ";")
+eventos = pd.read_csv("data/raw/2026match_register.csv", sep = ";")
 columnas = eventos.columns.tolist()
 print(f"las columnas de los eventos de 2026 son:\n {columnas}")
 print(eventos.shape)
@@ -788,7 +788,7 @@ eventos.to_excel("eventosWC26.xlsx", index=True)
 # =============================================================================
 
 #cargamos los datos y hacemos una exploracion incial para ver como esta construido el dataframe
-partidos = pd.read_csv("matches_mundial2026.csv", sep = ";")
+partidos = pd.read_csv("data/raw/matches_mundial2026.csv", sep = ";")
 print(f"las columnas de los partidos {partidos.columns.tolist()}")
 print(f"las dimensiones de los partidos son {partidos.shape}")
 print(f"informacion general del partido {partidos.info()}")
@@ -893,10 +893,10 @@ print(partidos["result_type"].value_counts(dropna=False))
 # =============================================================================
 
 # Exploramos las tablas de rondas, estadios, selecciones y árbitros y eliminamos claves repetidas.
-stages = pd.read_csv("tournament_stages.csv", sep=",")
-venues = pd.read_csv("worldcup_venues.csv", sep=";")
-teams = pd.read_csv("2026nationalteams.csv", sep=",")
-referees = pd.read_csv("index_referees.csv", sep=";")
+stages = pd.read_csv("data/raw/tournament_stages.csv", sep=",")
+venues = pd.read_csv("data/raw/worldcup_venues.csv", sep=";")
+teams = pd.read_csv("data/raw/2026nationalteams.csv", sep=",")
+referees = pd.read_csv("data/raw/index_referees.csv", sep=";")
 
 # Mostramos un ejemplo de cada tabla auxiliar y sus columnas.
 print(stages.head())
