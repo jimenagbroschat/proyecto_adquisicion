@@ -2,7 +2,7 @@
 # Proyecto de Adquisición y Visualización de Datos
 
 ## Mundial de Fútbol 2026
-## hecho por: Jimena Gómez Broschat y Paula Aparicio Pico.
+## Jimena Gómez Broschat y Paula Aparicio Pico.
 
 ## Descripción
 
