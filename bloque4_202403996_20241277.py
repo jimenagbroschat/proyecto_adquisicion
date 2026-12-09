@@ -175,7 +175,7 @@ plt.tight_layout()
 
 # Guardamos el gráfico para utilizarlo en la entrega.
 plt.savefig(
-    "distribucion_nacimientos_mundial_2026.png",
+    "graficos_bloque4/distribucion_nacimientos_mundial_2026.png",
     dpi=300,
     bbox_inches="tight")
 
@@ -368,7 +368,7 @@ for barra in ax.patches:
 
 plt.tight_layout()
 
-plt.savefig("representacion_grandes_ligas_mundial_2026.png",
+plt.savefig("graficos_bloque4/representacion_grandes_ligas_mundial_2026.png",
     dpi=300,
     bbox_inches="tight")
 
@@ -436,7 +436,7 @@ ax.legend(
 plt.tight_layout()
 
 plt.savefig(
-    "distribucion_ligas_por_seleccion.png",
+    "graficos_bloque4/distribucion_ligas_por_seleccion.png",
     dpi=300,
     bbox_inches="tight")
 
@@ -490,7 +490,7 @@ for barra in ax.patches:
 plt.tight_layout()
 
 plt.savefig(
-    "comparacion_grandes_ligas_mundiales.png",
+    "graficos_bloque4/comparacion_grandes_ligas_mundiales.png",
     dpi=300,
     bbox_inches="tight")
 
