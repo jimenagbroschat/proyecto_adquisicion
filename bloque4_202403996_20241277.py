@@ -511,7 +511,7 @@ y a la mayor presencia de futbolistas procedentes de otras ligas.
 # ============================================================
 
 # Cargamos el Excel del Bloque 1
-partidos = pd.read_excel("partidosWC26.xlsx")
+partidos = pd.read_excel("data/processed/partidosWC26.xlsx")
 
 # EXTRACCIÓN DE COORDENADAS DE LOS ESTADIOS
 # ============================================================
@@ -526,7 +526,7 @@ estadios["nombre_busqueda"] = estadios["estadio"].str.extract(r"\(([^)]+)\)")
 estadios["nombre_busqueda"] = estadios["nombre_busqueda"].fillna(estadios["estadio"])
 
 # Archivo donde guardaremos las coordenadas
-archivo = Path("estadiosWC26.xlsx")
+archivo = Path("data/processed/estadiosWC26.xlsx")
 
 # Función para obtener las coordenadas de un estadio
 def obtener_coordenadas(nombre, ciudad, pais):
