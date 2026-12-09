@@ -516,7 +516,7 @@ fig_top15.update_layout(
 
 st.plotly_chart(
     fig_top15,
-    width='stretch')
+    use_container_width=True)
 
 #comparamos el top 15 de rendimiento con el top 15
 # de jugadores con mayor valor de mercado.
@@ -636,7 +636,7 @@ fig_burbujas = px.scatter(
 
 st.plotly_chart(
     fig_burbujas,
-    width='stretch')
+    use_container_width=True)
 
 #identificamos posibles casos de sobre rendimiento
 # e infrarrendimiento.
@@ -697,7 +697,7 @@ if len(jugadores_burbujas) >= 4:
     else:
         st.dataframe(
             sobre_rendimiento.head(10),
-            width='stretch',
+            use_container_width=True,
             hide_index=True)
 
     st.write(
@@ -713,7 +713,7 @@ if len(jugadores_burbujas) >= 4:
     else:
         st.dataframe(
             infra_rendimiento.head(10),
-            width='stretch',
+            use_container_width=True,
             hide_index=True)
 else:
     st.warning(
@@ -981,7 +981,7 @@ if not arbitros_filtrados.empty:
 
     st.plotly_chart(
         fig_arbitral,
-        width='stretch')
+        use_container_width=True)
 
     #mostramos el resumen de los árbitros.
     st.write('### Resumen por árbitro')
@@ -1001,7 +1001,7 @@ if not arbitros_filtrados.empty:
 
     st.dataframe(
         resumen_mostrado,
-        width='stretch',
+        use_container_width=True,
         hide_index=True)
 
     #identificamos al árbitro más severo.
